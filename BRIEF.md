@@ -29,9 +29,9 @@ TechVerse Solution helps small and medium businesses build a stronger online pre
 | Custom Web Application | Custom quote | Booking systems, portals, custom tools |
 
 ### Hosting & Maintenance Subscription Tiers
-- **Basic — $15–$25/mo:** Reliable hosting, uptime monitoring, 1 small update/month
-- **Standard — $30–$45/mo:** Everything in Basic + monthly content updates, basic SEO, small feature tweaks
-- **Growth — $50–$100/mo:** Everything in Standard + new feature additions, third-party integrations, priority support (larger dev work quoted separately as custom projects)
+- **Basic — $29/mo:** Reliable hosting, uptime monitoring, 1 small update/month
+- **Standard — $49/mo:** Everything in Basic + monthly content updates, basic SEO, small feature tweaks
+- **Growth — $75/mo:** Everything in Standard + new feature additions, third-party integrations, priority support (larger dev work quoted separately as custom projects)
 
 ## Site Structure (Navigation)
 Home → Services → Pricing → About → Contact
